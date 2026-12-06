@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background-color: #172554;
+    position: fixed;
+    padding: 25px 15px;
+}
+
+.sidebar h3 {
+    color: white;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: #dbeafe;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Main Content */
+
+.main-content {
+    width: calc(100% - 240px);
+    margin-left: 240px;
+    min-height: 100vh;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Dashboard Cards */
+
+.card-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.card-box h6 {
+    color: #64748b;
+}
+
+.card-box h2 {
+    color: #172554;
+    margin-top: 15px;
+}
+
+/* Workspace Cards */
+
+.workspace-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Form */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    max-width: 500px;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #172554;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+    }
+
+}
+
+@media(max-width: 576px) {
+
+    .sidebar {
+        width: 120px;
+        padding: 15px 8px;
+    }
+
+    .sidebar h3 {
+        font-size: 15px;
+    }
+
+    .sidebar a {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    .main-content {
+        width: calc(100% - 120px);
+        margin-left: 120px;
+    }
+
+}
